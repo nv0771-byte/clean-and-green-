@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Renewable Energy Portfolio</title>
+<style>
+  /* === General === */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #0a0f1a;
+    color: #e0e8ff;
+    scroll-behavior: smooth;
+  }
+
+  /* === Sidebar + Hamburger === */
+  .sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180deg, #1a1f35, #0a0f1a);
+    overflow-x: hidden;
+    transition: 0.4s;
+    padding-top: 60px;
+    box-shadow: 3px 0 12px rgba(0, 255, 255, 0.3);
+  }
+
+  .sidebar a {
+    padding: 14px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #00e0ff;
+    display: block;
+    transition: 0.3s;
+    font-weight: bold;
+  }
+
+  .sidebar a:hover {
+    background-color: rgba(0, 255, 200, 0.15);
+    border-left: 5px solid #ff00aa;
+    color: #ffffff;
+  }
+
+  .openbtn {
+    font-size: 25px;
+    cursor: pointer;
+    background-color: #00ccff;
+    color: #0a0f1a;
+    padding: 10px 18px;
+    border: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    border-radius: 6px;
+    z-index: 3;
+    box-shadow: 0 4px 12px rgba(0, 255, 255, 0.4);
+    font-weight: bold;
+  }
+
+  .openbtn:hover {
+    background-color: #00ffaa;
+    color: #000;
+  }
+
+  .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 36px;
+    color: #ff00aa;
+    text-decoration: none;
+  }
+
+  /* === Content Area === */
+  .content {
+    margin: 0;
+    padding: 70px 30px;
+  }
+
+  section {
+    margin-bottom: 60px;
+    background: #141b2e;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 255, 255, 0.15);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+  }
+
+  h1 {
+    color: #00e0ff;
+    text-align: center;
+    font-size: 2.4em;
+    border-bottom: 4px solid #00ffaa;
+    padding-bottom: 10px;
+    text-shadow: 0 0 10px #00e0ff;
+  }
+
+  h2 {
+    color: #00ffaa;
+    border-bottom: 2px solid #ff00aa;
+    padding-bottom: 8px;
+    margin-top: 10px;
+    text-shadow: 0 0 6px #00ffaa;
+  }
+
+  img.diagram {
+    display: block;
+    max-width: 90%;
+    margin: 25px auto;
+    border: 3px solid #00ccff;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+  }
+
+  p.description {
+    font-size: 17px;
+    color: #d9e6ff;
+    line-height: 1.8;
+    background: rgba(0, 255, 255, 0.05);
+    padding: 25px 30px;
+    border-radius: 12px;
+    border-left: 5px solid #ff00aa;
+    box-shadow: 0 0 10px rgba(255, 0, 170, 0.3);
+    text-align: justify;
+  }
+
+  footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #00e0ff;
+    background: #111827;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 -2px 10px rgba(0, 255, 255, 0.2);
+  }
+
+  @media (max-width: 768px) {
+    .openbtn {
+      top: 10px;
+      left: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Hamburger button -->
+<button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+<!-- Sidebar -->
+<div id="mySidebar" class="sidebar">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="#home" onclick="closeNav()">Home</a>
+  <a href="#activity1" onclick="closeNav()">Activity 1</a>
+  <a href="#activity2" onclick="closeNav()">Activity 2</a>
+  <a href="#activity3" onclick="closeNav()">Activity 3</a>
+</div>
+
+<!-- Main content -->
+<div class="content">
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Renewable Energy Systems Portfolio</h1>
+    <p class="description">
+      This project explores three major renewable energy conversion systems — <strong>Ocean Thermal Energy Conversion (OTEC)</strong>, <strong>Solar Water Heating</strong>, and <strong>Wave Energy Desalination</strong>.  
+      Each section provides a detailed block diagram and explanation of the energy source, conversion process, output, and real-world relevance.
+      <br><br>
+      Through this portfolio, we highlight how integrated renewable systems can address both energy and water demands sustainably. These solutions support eco-friendly progress, especially in remote or coastal regions.
+    </p>
+  </section>
+
+  <!-- Activity 1 -->
+  <section id="activity1">
+    <h2>Activity 1: Ocean Thermal Energy Conversion (OTEC) System</h2>
+    <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/be386914-1561-4f67-b059-a75181d1ed31.png" alt="OTEC System Block Diagram" class="diagram" />
+    <p class="description">
+      <strong>Source of energy:</strong> OTEC harnesses the ocean's temperature gradient between warm surface seawater (25–30°C) and cold deep seawater (5–10°C). This continuous temperature difference provides a sustainable energy source for tropical coastal regions.  
+      <br><br>
+      <strong>Conversion process:</strong> Operating on a closed Rankine cycle, warm seawater vaporizes a low-boiling-point working fluid such as ammonia in an evaporator. The vapor drives a turbine connected to a generator to produce electricity. Cold deep seawater condenses the vapor in the condenser, completing the cycle.  
+      <br><br>
+      <strong>Output/utilization:</strong> The OTEC system delivers clean electricity and desalinated freshwater as a by-product of condensation.  
+      <br><br>
+      <strong>Real-world relevance:</strong> Ideal for island and coastal regions, OTEC provides renewable power and freshwater simultaneously without greenhouse gas emissions. It supports remote communities and marine-based industries while promoting sustainable coastal development.
+    </p>
+  </section>
+
+  <!-- Activity 2 -->
+  <section id="activity2">
+    <h2>Activity 2: Solar Water Heating System for a University Hostel</h2>
+    <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/cfc25004-1aa5-456e-8066-c16c90e259cc.png" alt="Solar Water Heating Block Diagram" class="diagram" />
+    <p class="description">
+      <strong>Source of energy:</strong> The solar water heating system captures the abundant solar radiation available throughout the day using rooftop collectors. The energy from sunlight is absorbed by black-coated absorber plates and converted into heat.  
+      <br><br>
+      <strong>Conversion process:</strong> Water (or a heat-transfer fluid) circulates through copper tubes beneath the absorber plate, absorbing and carrying the heat to an insulated storage tank. A small circulation pump maintains flow, and an auxiliary heater provides backup during low sunlight conditions.  
+      <br><br>
+      <strong>Output/utilization:</strong> The system provides up to 2000 liters of hot water per day for bathing, laundry, and kitchen needs in a university hostel, significantly reducing electricity usage.  
+      <br><br>
+      <strong>Real-world relevance:</strong> Solar water heating is a cost-effective and sustainable solution widely used in institutions, hospitals, and residential complexes. It reduces dependency on fossil fuels, lowers energy bills, and supports green campus initiatives.
+    </p>
+  </section>
+
+  <!-- Activity 3 -->
+  <section id="activity3">
+    <h2>Activity 3: Wave Energy Conversion System for Coastal Desalination</h2>
+    <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/51cd7e05-5a02-468e-9230-cd2ded99c798.png" alt="Wave Energy Conversion System Block Diagram" class="diagram" />
+    <p class="description">
+      <strong>Source of energy:</strong> Wave energy originates from wind-driven ocean surface motion. The continuous rise and fall of waves contain immense kinetic and potential energy.  
+      <br><br>
+      <strong>Conversion process:</strong> Wave Energy Converters (WECs), such as oscillating water columns or floating buoys, capture the vertical and horizontal motion of waves. This motion powers a hydraulic pump or air turbine connected to a generator, producing electricity. The generated energy operates a desalination unit using reverse osmosis to produce freshwater.  
+      <br><br>
+      <strong>Output/utilization:</strong> The main outputs are renewable electricity and freshwater. This system is ideal for island communities and coastal desalination plants.  
+      <br><br>
+      <strong>Real-world relevance:</strong> Integrating wave power with desalination offers a sustainable approach to address energy and water scarcity in coastal areas. Successful pilot installations in Portugal, Australia, and India highlight its real-world feasibility and future potential.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Renewable Energy Portfolio | Designed with 💡 and 🌊
+  </footer>
+
+</div>
+
+<script>
+  function openNav() {
+    document.getElementById("mySidebar").style.width = "220px";
+  }
+  function closeNav() {
+    document.getElementById("mySidebar").style.width = "0";
+  }
+</script>
+
+</body>
+</html>
